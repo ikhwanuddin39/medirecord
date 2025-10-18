@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediRecord - Sistem Rekam Medis Rumah Sakit</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome untuk ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-hospital"></i>
+                <h1>MediRecord</h1>
+            </div>
+            
+            <!-- Tombol menu mobile -->
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <!-- Menu Navigasi -->
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#" class="active">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#features">Fitur</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bagian Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-text">
+                <h2>Sistem Rekam Medis Modern</h2>
+                <p>Kelola data pasien dengan mudah, aman, dan efisien menggunakan sistem rekam medis digital kami.</p>
+                <a href="#features" class="btn">Pelajari Lebih Lanjut</a>
+            </div>
+            <div class="hero-image">
+                <img src="hero.png" alt="Rekam Medis">
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Tentang -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Tentang Sistem Kami</h2>
+            <p>MediRecord adalah sistem rekam medis digital yang dirancang khusus untuk rumah sakit dan fasilitas kesehatan. Platform kami memastikan informasi pasien disimpan dengan aman dan mudah diakses.</p>
+            
+            <div class="info-boxes">
+                <div class="box">
+                    <i class="fas fa-user-md"></i>
+                    <h3>500+</h3>
+                    <p>Tenaga Medis</p>
+                </div>
+                <div class="box">
+                    <i class="fas fa-hospital"></i>
+                    <h3>50+</h3>
+                    <p>Rumah Sakit</p>
+                </div>
+                <div class="box">
+                    <i class="fas fa-file-medical"></i>
+                    <h3>1 Juta+</h3>
+                    <p>Rekam Medis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Fitur -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Fitur Utama</h2>
+            
+            <div class="feature-cards">
+                <div class="card">
+                    <i class="fas fa-lock"></i>
+                    <h3>Keamanan Data</h3>
+                    <p>Data pasien dilindungi dengan sistem enkripsi tingkat tinggi.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-id-card"></i>
+                    <h3>Akses Terotorisasi</h3>
+                    <p>Hanya petugas yang berwenang dapat mengakses data pasien.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-history"></i>
+                    <h3>Riwayat Lengkap</h3>
+                    <p>Menyimpan riwayat lengkap pemeriksaan, obat, dan diagnosis pasien.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-sync"></i>
+                    <h3>Integrasi Sistem</h3>
+                    <p>Terintegrasi dengan sistem manajemen rumah sakit yang sudah ada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Layanan -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Layanan Kami</h2>
+            
+            <div class="service-list">
+                <div class="service">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <div class="service-info">
+                        <h3>Migrasi Data</h3>
+                        <p>Kami membantu memindahkan rekam medis lama ke sistem digital yang baru.</p>
+                    </div>
+                </div>
+                <div class="service">
+                    <i class="fas fa-cogs"></i>
+                    <div class="service-info">
+                        <h3>Kustomisasi Sistem</h3>
+                        <p>Menyesuaikan sistem dengan kebutuhan rumah sakit Anda.</p>
+                    </div>
+                </div>
+                <div class="service">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div class="service-info">
+                        <h3>Pelatihan Staff</h3>
+                        <p>Pelatihan komprehensif untuk seluruh tenaga medis dan administrasi.</p>
+                    </div>
+                </div>
+                <div class="service">
+                    <i class="fas fa-headset"></i>
+                    <div class="service-info">
+                        <h3>Dukungan 24/7</h3>
+                        <p>Tim support siap membantu Anda setiap saat.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Kontak -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Jl. Kesehatan No. 123, Jakarta</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>021-555-6789</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@medirecord.com</p>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-hospital"></i>
+                    <h3>MediRecord</h3>
+                    <p>Sistem Rekam Medis Digital</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Tautan</h4>
+                    <ul>
+                        <li><a href="#">Beranda</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#features">Fitur</a></li>
+                        <li><a href="#services">Layanan</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 MediRecord. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript sederhana untuk menu responsif -->
+    <script>
+        // Mendapatkan elemen tombol menu dan navigasi
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        
+        // Menambahkan event listener untuk toggle menu
+        menuToggle.addEventListener('click', function() {
+            mainNav.classList.toggle('show');
+            menuToggle.classList.toggle('active');
+        });
+        
+        // Menutup menu saat link di klik
+        const navLinks = document.querySelectorAll('#mainNav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mainNav.classList.remove('show');
+                menuToggle.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
